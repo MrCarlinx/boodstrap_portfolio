@@ -1,0 +1,194 @@
+/* Import Fonts */
+@import url(./fonts.css);
+
+/* import css variabels */
+@import url(./partials/_variables.css);
+
+/* import CSS global */
+@import url(./partials/_globais.css);
+
+/* start navegation  */
+.header_area .min-menu .navbar .navbar-brand{
+    padding: 0 2px 0 5rem;
+}
+.header_area .min-menu .navbar{
+    padding: 1rem 10rem;
+
+}
+.header_area .min-menu .nav-item .nav-link{
+    /* font-family: 'Delius', cursive;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 2px; */
+
+    font: normal 500 15px/20px var(--delius);
+    text-transform: uppercase;
+    padding: 10px;
+    color: var(--gradiente-color);
+} 
+.header_area .min-menu .navbar .active{
+    background: var(--gradiente-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+}
+.header_area .min-menu .navbar a:hover{
+    background: var(--gradiente-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+
+/* end navegation */
+
+/* Banner Area */
+
+.site-main .site-banner{
+    background: url(../img/home-banner.png) no-repeat 0% 50%;
+
+}
+.site-main .site-banner site-title h3{
+    padding-top: 35%;
+    font-weight: 500;
+}
+.site-main .site-banner site-title h3::after{
+    content: "     ";
+    height: 2px;
+    width: 18vw;
+    background: black;
+    display: inline-block;
+    margin-left: 5%;
+    transform: translate(-10px);
+    
+}
+.site-main .site-banner site-title h1{
+    font-size: 5rem;   
+}
+.site-main .site-banner site-title h4{
+    font-size: 1.5rem;   
+}
+.site-main .site-banner .banner-image > img{
+    padding: 7rem 0;
+    width: 90rem;
+}
+/* end Banner Area */
+
+/* Start About area */
+.site-main .about-area{
+    padding: 8rem 5rem;
+}
+.site-main .about-area .about-title h2 > span{
+    display: block;
+    font: normal bold 49px/60px var(--delius);
+    letter-spacing: normal;
+}
+.site-main .about-area .about-title .paragraph > p{
+    padding: 4rem ;
+}
+/* End About Area */
+
+
+
+/* Start Brand area */
+.site-main .brand-area{
+    padding: 1rem 20rem;
+    margin-bottom: 4rem;
+}
+.site-main .brand-area .first-row .col-lg-4{
+    display: flex;
+    justify-content: center;
+}
+.site-main .brand-area .first-row .col-lg-4 > .single-brand{
+    border: 1px solid var(--border-color);
+    text-align: center;
+    padding: 1.8rem 0rem;
+    margin: .9rem 0;
+    width: 180px;
+    height: 100px;
+    cursor: pointer;
+    transition: transform .4s ease;
+}
+.site-main .brand-area .first-row .col-lg-4 > .single-brand > img{
+    width: 50%;
+}
+.site-main .brand-area .first-row .col-lg-4 > .single-brand:hover{
+    box-shadow: var(--box-shadow);
+    transform: scale(1.1);
+    
+}
+.site-main .brand-area .first-row .col-lg-4 > .single-brand:hover{
+    filter: brightness(0.15);
+
+}
+.site-main .brand-area .exprience-area{
+    padding-left: 1rem;
+    background-color: black ;
+}
+.site-main .brand-area .exprience-area .span{
+    display: block;
+    padding-left: 2rem;
+}
+.site-main .brand-area .exprience-area .years-area{
+    background: url(../img/client-info-bg.png) no-repeat 0% 50%;
+    padding: 2rem 0rem;
+    width: 40rem;
+    height: 18rem;
+    padding-left: 4rem;
+    position: relative;
+}
+.site-main .brand-area .exprience-area .years-area .years{
+    font: normal bold 84px/40px var(--delius);
+    color: var(--primary-color);
+
+
+}
+site-main .brand-area .exprience-area .years-area h2{
+    font: normal bold 22px/30px var(--delius);
+
+    
+
+}
+site-main .brand-area .exprience-area .years-area .call-now{
+    padding-left: 10rem;
+}
+
+/* End brand Area */
+
+
+.site-main .services-area{
+    padding: 5rem 2rem;
+}
+.site-main .services-area .services-title{
+    padding: 0rem 14rem;
+}
+.site-main .services-area .services-title h1{
+    font-size: 35px;
+    letter-spacing: 12px;
+} 
+.site-main .services-area .services{
+    background: rgba(248, 252, 253, 0.973);
+    padding: 2rem 0;
+    width: 16rem;
+    margin: 5rem .5rem;
+    transition: transform .4s ease;
+} 
+.site-main .services-area .services:hover{
+    box-shadow: var(--box-shadow);
+    cursor: pointer;
+
+}
+
+
+
+footer.footer-area{
+    
+    padding: 5rem 0;
+    background: url(../img/footer-bg.png) no-repeat;
+}
+footer.footer-area .social h5{
+    font: normal bold 500 23px/30px var(--delius);
+    
+}

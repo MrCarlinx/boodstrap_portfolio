@@ -1,0 +1,48 @@
+/* 340px */
+@media only screen and (max-width: 340px) {
+
+.header-area .min-menu .navbar,
+.header-area .min-menu .navbar .navbar-brand,
+.site-main .services-area{
+    padding: 2%;
+    margin: 0%;
+}
+.site-main .site-banner .site-title h1{
+    font-size: 41px;
+    
+}
+
+.site-main .site-area .services{
+    width: 13rem;
+}
+
+}
+@media only screen and (max-width: 792px) {
+
+.site-main .about-area .about-title h2 > span{
+    display: block;
+    font: normal bold 49px/60px var(--delius);
+    letter-spacing: normal;
+}
+.site-main .brand-area .exprience-area .years-area{
+    background: url(../img/client-info-bg.png) no-repeat 0% 50%;
+    padding: 2rem 0rem;
+    width: 40rem;
+    height: 18rem;
+    padding-left: 4rem;
+    position: relative;
+
+}
+site-main .brand-area .exprience-area .years-area .call-now{
+    padding-left: 10rem;
+}
+
+}
+
+
+@media only screen and (max-width: 1910px){
+    .header-area .min-menu .navbar{
+        padding: 45px;
+    }
+
+}
